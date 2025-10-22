@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body{
+    @apply px-30 py-30 bg-gradient-to-tr from-blue-700  to-blue-300;
+}
